@@ -16,7 +16,7 @@ and psyplot.
 	- PyNGL example data sets
 	- NCL web example data sets
 	- Special data sets
-<br>
+
  
 ## Why another GitHub repository?
 
@@ -30,32 +30,32 @@ With this repository we want to provide example scripts and show which modules c
 
 ## Installation
 
->	We recommend to use one of the conda packages, miniconda or anaconda, to create your own 
-	python environment and install the software on your computer.
+We recommend to use one of the conda packages, miniconda or anaconda, to create your own 
+python environment and install the software on your computer.
 
->	&nbsp; &nbsp; Anaconda  &nbsp;&nbsp; [https://www.anaconda.com/](https://www.anaconda.com/) <br>
->	&nbsp; &nbsp; Miniconda &nbsp; [https://docs.conda.io/en/latest/miniconda.html](https://docs.conda.io/en/latest/miniconda.html)
+&nbsp; &nbsp; Anaconda  &nbsp;&nbsp; [https://www.anaconda.com/](https://www.anaconda.com/) <br>
+&nbsp; &nbsp; Miniconda &nbsp; [https://docs.conda.io/en/latest/miniconda.html](https://docs.conda.io/en/latest/miniconda.html)
 
->	Some of the recommended modules need to be installed using pip.
+Some of the recommended modules need to be installed using pip.
 
->	&nbsp; &nbsp; Pip &nbsp; &nbsp; [https://pypi.org/project/pip/](https://pypi.org/project/pip/)
- 
->	Once you have installed the conda and pip software, activate the environment and 
-	install additional modules, like
+&nbsp; &nbsp; Pip &nbsp; &nbsp; [https://pypi.org/project/pip/](https://pypi.org/project/pip/)
 
->	+ PyNIO
->	+ PyNGL
->	+ xarray  >=0.11.0 
->	+ xesmf
->	+ cfgrib
->	+ pyshp   >=2.0.0
->	+ matplotlib
->	+ cartopy
+Once you have installed the conda and pip software, activate the environment and 
+install additional modules, like
+
++ PyNIO
++ PyNGL
++ xarray  >=0.11.0 
++ xesmf
++ cfgrib
++ pyshp   >=2.0.0
++ matplotlib
++ cartopy
  
 
 #### Create the environment and install modules
 
->	We recommend to use python 3.6. And since we want to use the PyNGL software in the first 
+We recommend to use python 3.6. And since we want to use the PyNGL software in the first 
 place we call the new environment 'pyngl_py3'.
 
 
@@ -79,26 +79,25 @@ place we call the new environment 'pyngl_py3'.
 
 ## Example data
 
->	We try to use only data files from the PyNGL installation or from the NCL examples web page. 
+We try to use only data files from the PyNGL installation or from the NCL examples web page. 
 
 #### PyNGL example data sets
 
->	Let's stay with the name of the environment 'pyngl_py3' from above, the example data files 
-    from PyNGL can then be found in
+Let's stay with the name of the environment 'pyngl_py3' from above, the example data files 
+from PyNGL can then be found in
 
 ```
-        <your-conda-installation-path>/envs/pyngl_py3/lib/python3.7/site-packages/ngl/ncarg/data/
+    <your-conda-installation-path>/envs/pyngl_py3/lib/python3.7/site-packages/ngl/ncarg/data/
 ```
 
 #### NCL web example data sets
 
->	The NCL example data sets can be found at
+The NCL example data sets can be found at
 [http://www.ncl.ucar.edu/Applications/Data/](http://www.ncl.ucar.edu/Applications/Data/).
 
 #### Special data sets
 
->	Sometimes we need data sets to demonstrate special cases. These data sets are added 
-    to the script directories where they are used.
+Sometimes we need data sets to demonstrate special cases. These data sets are added to the script directories where they are used.
 
 <br>
 <br>
