@@ -87,7 +87,7 @@ Let's stay with the name of the environment 'pyngl_py3' from above, the example 
 from PyNGL can then be found in
 
 ```
-    <your-conda-installation-path>/envs/pyngl_py3/lib/python3.7/site-packages/ngl/ncarg/data/
+<your-conda-installation-path>/envs/pyngl_py3/lib/python3.7/site-packages/ngl/ncarg/data/
 ```
 
 #### NCL web example data sets
